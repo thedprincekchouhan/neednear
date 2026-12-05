@@ -1,0 +1,6 @@
+{
+  "name": "NeedNear",
+  "description": "Hyper-local collegiate peer-to-peer marketplace to borrow, rent, and pass along textbooks, graphing calculators, lab kits, and study gear at monitored campus safe hubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
